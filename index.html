@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySpotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="container flex bg-black p-1 ">
+        <div class="left">
+            <div class="home bg-grey p1 rounded">
+                <div class="logo"><img class="invert" src="Assets/logo.svg" alt="logo"></div>
+                <ul>
+                    <li><img class="invert" src="Assets/home.svg" alt="home">Home</li>
+                    <li><img class="invert" src="Assets/search.svg" alt="search">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey flex  rounded">
+                <div class="yourLib">Your Library</div>
+                <div class="plusSign invert"><img src="Assets/plus.svg" alt="plus"></div>
+            </div>
+
+            <div class="footer bg-grey rounded p-1 ">
+                <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                </div>
+                <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+            </div>
+
+        </div>
+        <div class="right">
+            <div class="header bg-grey flex rounded">
+                <div class="nav">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M10.8284 12.0007L15.7782 16.9504L14.364 18.3646L8 12.0007L14.364 5.63672L15.7782 7.05093L10.8284 12.0007Z">
+                        </path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M13.1717 12.0007L8.22192 7.05093L9.63614 5.63672L16.0001 12.0007L9.63614 18.3646L8.22192 16.9504L13.1717 12.0007Z">
+                        </path>
+                    </svg>
+
+                </div>
+                <div class="button">
+                    <button class="signup">Sign up</button>
+                    <button class="login">Log in</button>
+                </div>
+
+            </div>
+
+            <div class="spotifyPlaylist bg-grey">
+                <h2>Spotify Playlists</h2>
+                <div class="cardContainer flex">
+                    <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M10 8L16 12L10 16V8Z" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02fa747621a53c8e2cc436dee0" alt="hitsCover">
+                        <h4>Happy Hits!</h4>
+                        <p>Hits to boost your mood and fill you with happiness!</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M10 8L16 12L10 16V8Z" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://images.pexels.com/photos/1876279/pexels-photo-1876279.jpeg" alt="hitsCover">
+                        <h4>Chill Vibes</h4>
+                        <p>Relax and unwind with chilled out tracks.</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M10 8L16 12L10 16V8Z" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://images.pexels.com/photos/3642350/pexels-photo-3642350.jpeg" alt="hitsCover">
+                        <h4>Workout Energy</h4>
+                        <p>High-energy hits to power up your workouts.</p>
+                    </div>
+
+                     <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M10 8L16 12L10 16V8Z" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://images.pexels.com/photos/6864493/pexels-photo-6864493.jpeg" alt="hitsCover">
+                        <h4>Top 50 Global</h4>
+                        <p>The most played tracks around the world, updated daily.</p>
+                    </div>
+
+                   <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="12" fill="#1DB954" />
+                                <path d="M10 8L16 12L10 16V8Z" fill="black" />
+                            </svg>
+                        </div>
+                        <img src="https://images.pexels.com/photos/9418570/pexels-photo-9418570.jpeg" alt="hitsCover">
+                        <h4>Lo-Fi Beats</h4>
+                        <p>Beats to relax, study, and chill to.</p>
+                    </div>
+                </div>
+                <div class="playBar">
+                    <div class="player">
+                        <img src="./Assets/prevsong.svg" alt="prev">
+                        <img src="./Assets/play.svg" alt="Play">
+                        <img src="./Assets/nextsong.svg" alt="next">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

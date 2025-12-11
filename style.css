@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-family: 'spot2', sans-serif;
+    overflow: scroll;
+}
+
+.left {
+    width: 25vw;
+    padding: 8px;
+}
+
+.home {
+    padding: 10px;
+}
+
+.home ul li {
+    width: 20px;
+    list-style: none;
+    gap: 10px;
+    display: flex;
+    width: 15px;
+    padding-top: 10px;
+}
+
+.library {
+    padding: 8px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.plusSign {
+    display: flex;
+    width: 12px;
+    padding: 5px;
+}
+
+.plusSign:hover {
+    filter: invert(0);
+    background-color: #1d1c1c;
+    border-radius: 100%;
+}
+
+footer {
+    text-decoration: none;
+    color: white;
+    margin-top: 10px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    height: 200vh;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: small;
+}
+
+.right {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.header {
+    width: 99%;
+    justify-content: space-between;
+    align-items: start;
+    padding: 8px;
+    align-items: center;
+    background-color: darkslategrey;
+}
+
+.nav svg {
+    width: 20px;
+    background-color: black;
+    border-radius: 100%;
+
+}
+
+.nav svg:hover {
+    width: 20px;
+    background-color: #121212;
+    border-radius: 100%;
+    box-shadow: #1d1c1c;
+    color: white;
+}
+
+.nav button {
+    margin: 15px;
+}
+
+.button .signup {
+    background-color: #121212;
+    color: rgb(212, 211, 211);
+    font-weight: bold;
+    width: 75px;
+    height: 30px;
+    border: none;
+    font-family: 'spot1', sans-serif;
+}
+
+.button .signup:hover {
+    background-color: #121212;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    width: 75px;
+    height: 30px;
+    border: none;
+}
+
+.button .login {
+    background-color: white;
+    color: whit#121212;
+    font-weight: bold;
+    width: 75px;
+    height: 35px;
+    border: none;
+    border-radius: 40px;
+    font-family: 'spot1', sans-serif;
+    margin-right: 10px;
+}
+
+.button .login:hover {
+    background-color: rgb(158, 157, 157);
+    color: whit#121212;
+    font-weight: bold;
+    width: 75px;
+    height: 35px;
+    border: none;
+    border-radius: 40px;
+}
+
+.spotifyPlaylist {
+    padding: 16px;
+    width: 97.3%;
+    height: 81vh;
+}
+
+.card {
+    font-weight: 100;
+    font-family: spot3;
+    width: min-content;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.card h3 {
+    line-height: 25px;
+}
+
+.card p {
+    line-height: 22px;
+}
+
+.card:hover {
+    font-weight: 100;
+    font-family: spot3;
+    background-color: #1d1c1c;
+    width: min-content;
+    padding: 15px;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.play svg {
+    width: 35px;
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 90px;
+    display: block;
+    transition: transform 3s ease;
+    opacity: 0;
+
+}
+
+.play svg:hover {
+    width: 35px;
+    position: absolute;
+    box-shadow: #121212;
+    transform: scale(1.2);
+    display: block;
+
+
+}
+
+.card:hover .play svg {
+    display: block;
+    margin-top: 125px;
+    opacity: 1;
+}
+
+.cardContainer {
+width: 100%;
+}
+.playBar{
+    position: absolute;
+    bottom:0;
+    background-color: rgb(117, 136, 117);
+    width: 75%;
+    padding: 12px;
+}
+
+.player{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap :12px;
+}
+.player img{
+    filter: invert(0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
